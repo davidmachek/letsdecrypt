@@ -170,5 +170,3 @@ Blowfish, RC4, RC5, XOR and one-time pad keys have no fixed length and are read 
 ## License
 
 Released under the [MIT License](LICENSE).
-
-Project website: [rasmnout.tech/letsdecrypt](https://rasmnout.tech/letsdecrypt)
