@@ -1,0 +1,78 @@
+--caesar --key '3' --go-decrypt 'Khoor, Zruog!'|Hello, World!
+--caesar --go-decrypt 'Wkh txlfn eurzq ira mxpsv ryhu wkh odcb grj'|The quick brown fox jumps over the lazy dog
+--rot13 --go-decrypt 'Uryyb'|Hello
+--rot47 --go-decrypt 'w6==@ (@C=5P'|Hello World!
+--atbash --go-decrypt 'Svool'|Hello
+--affine --key '5,8' --go-decrypt 'IHHWVC SWFRCP'|AFFINE CIPHER
+--substitution --key 'QWERTYUIOPASDFGHJKLZXCVBNM' --go-decrypt 'ITSSG'|HELLO
+--keyword --key 'ZEBRAS' --go-decrypt 'SIAA ZQ LKBA'|FLEE AT ONCE
+--vigenere --key 'LEMON' --go-decrypt 'LXFOPVEFRNHR'|ATTACKATDAWN
+--beaufort --key 'FORTIFICATION' --go-decrypt 'CKMPVCPVWPIWUJOGIUAPVWRIWUUK'|DEFENDTHEEASTWALLOFTHECASTLE
+--autokey --key 'QUEENLY' --go-decrypt 'QNXEPVYTWTWP'|ATTACKATDAWN
+--porta --key 'FORTIFICATION' --go-decrypt 'SYNNJSCVRNRLAHUTUKUCVRYRLANY'|DEFENDTHEEASTWALLOFTHECASTLE
+--trithemius --go-decrypt 'HFNOS'|HELLO
+--playfair --key 'playfair example' --go-decrypt 'BMODZBXDNABEKUDMUIXMMOUVIF'|HIDETHEGOLDINTHETREXESTUMP
+--hill --key 'HILL' --go-decrypt 'APADJTFTWLFJ'|SHORTEXAMPLE
+--hill --key 'GYBNQKURP' --go-decrypt 'POH'|ACT
+--polybius --go-decrypt '23 15 31 31 34'|HELLO
+--bifid --key 'BGWKZQPNDSIOAXEFCLUMTHYVR' --go-decrypt 'UAEOLWRINS'|FLEEATONCE
+--nihilist --key 'ZEBRAS,RUSSIAN' --go-decrypt '37 106 62 36 67 47 86 26 104 53 62 77 27 55 57 66 55 36 54 27'|DYNAMITEWINTERPALACE
+--adfgvx --key 'NA1C3H8TB2OME5WRPD4F6G7I9J0KLQSUVXYZ,PRIVACY' --go-decrypt 'DGDDDAGDDGAFADDFDADVDVFAADVX'|ATTACKAT1200AM
+--adfgx --key 'BTALPDHOZKQFVSNGICUXMREWY,CARGO' --go-decrypt 'FAXDFADDDGDGFFFAFAXAFAFX'|ATTACKATONCE
+--columnar --key 'ZEBRAS' --go-decrypt 'EVLNACDTESEAROFODEECWIREE'|WEAREDISCOVEREDFLEEATONCE
+--double-columnar --key 'ZEBRAS,STRIPE' --go-decrypt 'CAEENSOIAEDRLEFWEDREEVTOC'|WEAREDISCOVEREDFLEEATONCE
+--rail-fence --key '3' --go-decrypt 'WECRLTEERDSOEEFEAOCAIVDEN'|WEAREDISCOVEREDFLEEATONCE
+--enigma --key 'I II III,AAA,AAA' --go-decrypt 'BDZGO'|AAAAA
+--enigma --key 'II IV V,BUL,BLA,AV BS CG DL FU HZ IN KM OW RX' --go-decrypt 'EDPUDNRGYSZRCXNUYTPOMRMBOFKTBZREZKMLXLVEFGUEYSIOZVEQMIKUBPMMYLKLTTDEISMDICAGYKUACTCDOMOHWXMUUIAUBSTSLRNBZSZWNRFXWFYSSXJZVIJHIDISHPRKLKAYUPADTXQSPINQMATLPIFSVKDASCTACDPBOPVHJK'|AUFKLXABTEILUNGXVONXKURTINOWAXKURTINOWAXNORDWESTLXSEBEZXSEBEZXUAFFLIEGERSTRASZERIQTUNGXDUBROWKIXDUBROWKIXOPOTSCHKAXOPOTSCHKAXUMXEINSAQTDREINULLXUHRANGETRETENXANGRIFFXINFXRGTX
+--chaocipher --key 'HXUCZVAMDSLKPEFJRIGTWOBNYQ,PTLNBQDEOYSFAVZKGJRIHWXUMC' --go-decrypt 'OAHQHCNYNXTSZJRRHJBYHQKSOUJY'|WELLDONEISBETTERTHANWELLSAID
+--bacon --go-decrypt 'AABBB AABAA ABABB ABABB ABBBA'|HELLO
+--morse --go-decrypt '.... .. / - .... . .-. .'|HI THERE
+--tap --go-decrypt '.. ... . .....'|HE
+--a1z26 --go-decrypt '8 5 12 12 15'|HELLO
+--binary --go-decrypt '01001000 01101001'|Hi
+--xor --key 'hex:2a' --go-decrypt '624f464645'|Hello
+--affine --go-decrypt 'IHHWVC SWFRCP WU VAZ I UCSEPC SWFRCP'|AFFINE CIPHER IS NOT A SECURE CIPHER
+--four-square --key 'EXAMPLE,KEYWORD' --go-decrypt 'FYNFNEHWBXAFFOKHMD'|HELPMEOBIWANKENOBI
+--scytale --key '4' --go-decrypt 'WECRLTEEDOEEOAIVDENRSEFAC'|WEAREDISCOVEREDFLEEATONCE
+--gronsfeld --key '31415' --go-decrypt 'GFJFSGULFJDTX'|DEFENDTHEEAST
+--variant-beaufort --key 'LEMON' --go-decrypt 'PPHMPZWHPNLJ'|ATTACKATDAWN
+--base64 --go-decrypt 'SGVsbG8gV29ybGQ='|Hello World
+--base32 --go-decrypt 'JBSWY3DP'|Hello
+--base16 --go-decrypt '48656c6c6f'|Hello
+--base58 --go-decrypt '2NEpo7TZRRrLZSi2U'|Hello World!
+--ascii85 --go-decrypt '87cURDZ'|Hello
+--url --go-decrypt 'a%20b%21'|a b!
+--rsa --key 'p=61,q=53,e=17' --go-decrypt '2790'|A
+--rsa --key 'n=3233,e=17' --go-decrypt '2790'|A
+--merkle-hellman --key 'w=2 7 11 21 42 89 180 354,q=881,r=588' --go-decrypt '1129'|a
+--rabin --key 'p=7,q=11' --go-decrypt 23|67 32 10 45
+--aes-128 --mode ecb --key hex:0102030405060708090a0b0c0d0e0f10 --go-decrypt 025aaf2784d8410794762c964e289d228a3750cd07cfa8aca8e9fc2555a5069c|attack at dawn, bring tea
+--aes-128 --mode cbc --key hex:0102030405060708090a0b0c0d0e0f10 --iv hex:000102030405060708090a0b0c0d0e0f --go-decrypt 741eca4d3403d21e1f54502353d9d2e305ecd485ac2e9e48d53976cafce9d402|attack at dawn, bring tea
+--aes-128 --mode cfb --key hex:0102030405060708090a0b0c0d0e0f10 --iv hex:000102030405060708090a0b0c0d0e0f --go-decrypt 0e7eeb9ea8f3ff2e0005935c7ed5f1db46d619f45045e5b9bb|attack at dawn, bring tea
+--aes-128 --mode ofb --key hex:0102030405060708090a0b0c0d0e0f10 --iv hex:000102030405060708090a0b0c0d0e0f --go-decrypt 0e7eeb9ea8f3ff2e0005935c7ed5f1db6691c9ddf53cb0b3c9|attack at dawn, bring tea
+--aes-128 --mode ctr --key hex:0102030405060708090a0b0c0d0e0f10 --iv hex:000102030405060708090a0b0c0d0e0f --go-decrypt 0e7eeb9ea8f3ff2e0005935c7ed5f1db4250453e85db69b34b|attack at dawn, bring tea
+--aes-128 --mode gcm --key hex:0102030405060708090a0b0c0d0e0f10 --iv hex:000102030405060708090a0b --go-decrypt 5a39d588d19c7af9b079aef046bf5dae79d073ad9c71c3bb0fa6948e4a7315f6bb1b2c8e736dc4b701|attack at dawn, bring tea
+--aes-192 --mode ecb --key hex:0102030405060708090a0b0c0d0e0f101112131415161718 --go-decrypt e02f16d6aefd4007c1c70cce9d9f761b9195649be96cb39746996ec6a8fa7771|attack at dawn, bring tea
+--aes-192 --mode cbc --key hex:0102030405060708090a0b0c0d0e0f101112131415161718 --iv hex:000102030405060708090a0b0c0d0e0f --go-decrypt 8f46f6078eeebfb6fc1bb43930fb4433cfad9e5c0bfe402d5ae8cab8eaa211d9|attack at dawn, bring tea
+--aes-256 --mode ecb --key hex:0102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f20 --go-decrypt d2f1534dd67573ad2cd4b5f782c7b52e81a17ecf9584207cebd0e3b9fab09085|attack at dawn, bring tea
+--aes-256 --mode cbc --key hex:0102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f20 --iv hex:000102030405060708090a0b0c0d0e0f --go-decrypt 09487a29bb981e2c4aafb2451b6c3593b9cc8247bb52facc7395be54cacb98f2|attack at dawn, bring tea
+--des --mode ecb --key hex:0102030405060708 --go-decrypt 583b290e8f9946bde7ea53095e30ec3523c61e715bd6d5bef719ab45976c89e7|attack at dawn, bring tea
+--des --mode cbc --key hex:0102030405060708 --iv hex:0001020304050607 --go-decrypt e64fc7cc64ac85a31483d02092c56ba4d30d12a69f70002e542ec67303ee26dc|attack at dawn, bring tea
+--3des --mode ecb --key hex:0102030405060708090a0b0c0d0e0f101112131415161718 --go-decrypt 885cc3eaed2a757cb38c1d3aa1edfa1694bc010fcc4163cf243511eedc56d362|attack at dawn, bring tea
+--3des --mode cbc --key hex:0102030405060708090a0b0c0d0e0f101112131415161718 --iv hex:0001020304050607 --go-decrypt 16fac6727be5d33aefdd48e9844abc515db94ec157ef894b8293738d7144b3f8|attack at dawn, bring tea
+--blowfish --mode ecb --key hex:0102030405060708090a0b0c0d0e0f10 --go-decrypt fbe787b1726c1f7d1e7cd7a46d79c3c50b6a132a2298b59ff28a9da03c94f285|attack at dawn, bring tea
+--blowfish --mode cbc --key hex:0102030405060708090a0b0c0d0e0f10 --iv hex:0001020304050607 --go-decrypt f485efe77d1033bc39aefd9ccce4812a44c92388a212eeb88ca822fc0aca99c6|attack at dawn, bring tea
+--twofish --mode ecb --key hex:0102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f20 --go-decrypt 8af23277b461afff0e174a89eea1c87a70bbd5f6168ae9002b961ee3ab4749b3|attack at dawn, bring tea
+--twofish --mode cbc --key hex:0102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f20 --iv hex:000102030405060708090a0b0c0d0e0f --go-decrypt e899a6571e85a381de572abda33761ca19e5f02d9da30f904a4763bcb158cb16|attack at dawn, bring tea
+--serpent --mode ecb --key hex:0102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f20 --go-decrypt 1a3499ffee95541fd26e1a2d6c47cf4f071c8a96301321bcfc5a3b0b300a2f66|attack at dawn, bring tea
+--serpent --mode cbc --key hex:0102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f20 --iv hex:000102030405060708090a0b0c0d0e0f --go-decrypt ef835a30215e293c58e754c2de872434184a44c5274f8b43f8e7025bba83dfaa|attack at dawn, bring tea
+--idea --mode ecb --key hex:0102030405060708090a0b0c0d0e0f10 --go-decrypt f3fee7bbf7d1a63f0b6612474f06ec7d6ab4c2113c707d2dad25ac0cb5f551ae|attack at dawn, bring tea
+--idea --mode cbc --key hex:0102030405060708090a0b0c0d0e0f10 --iv hex:0001020304050607 --go-decrypt 7951acfc062ba333b19e1d3554fc7b0c6508f7e39d11aed1b8be36b4c84c04f4|attack at dawn, bring tea
+--sm4 --mode ecb --key hex:0102030405060708090a0b0c0d0e0f10 --go-decrypt f20c13c6f9248d14bfb356c654375ce84177e35842e331735339e1efedac33b6|attack at dawn, bring tea
+--sm4 --mode cbc --key hex:0102030405060708090a0b0c0d0e0f10 --iv hex:000102030405060708090a0b0c0d0e0f --go-decrypt 906fce24ce3111f8dde62088e2bcc3eb06e7aa39bb06d099ffafb682da05e080|attack at dawn, bring tea
+--rc4 --key hex:0102030405060708090a0b0c0d0e0f10 --go-decrypt fbb3b8fb03f63e96c6b34cf8ba8a37b7303aadfbf734660f0f|attack at dawn, bring tea
+--salsa20 --key hex:0102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f20 --nonce hex:0001020304050607 --go-decrypt 63dae0e9f14f8d618c5d2a6d374a03b8a4d085dee67b0bc5da|attack at dawn, bring tea
+--chacha20 --key hex:0102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f20 --nonce hex:000102030405060708090a0b --go-decrypt b3b081ac22cdb44c29c5c44db1ebfab5fd5e6f143d4efaedf4|attack at dawn, bring tea
+--chacha20-poly1305 --key hex:0102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f20 --nonce hex:000102030405060708090a0b --go-decrypt 81dfc1b993c83437aa9537b62e317b5b1a0484664a80206a310798e6f84c4910bc92ed72498453ca2e|attack at dawn, bring tea
+--xtea --mode ecb --no-padding --key 000102030405060708090a0b0c0d0e0f --go-decrypt 497df3d072612cb5|ABCDEFGH
+--speck --mode ecb --no-padding --key 000102030405060708090a0b0c0d0e0f --go-decrypt 180d575cdffe60786532787951985da6| made it equival
